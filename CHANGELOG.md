@@ -2,6 +2,15 @@
 
 Changelog of rimfrost-framework-process.
 
+## 2.2.1 (2026-12-04)
+
+### Bug Fixes
+
+-  Bump dependencies ([3c783](https://github.com/Forsakringskassan/rimfrost-framework-process/commit/3c7838bd1e2bdb1) Lars Persson)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([95240](https://github.com/Forsakringskassan/rimfrost-framework-process/commit/95240a5f9afb6c3) renovate[bot])  
 ## 2.2.0 (2026-11-27)
 
 ### Features
