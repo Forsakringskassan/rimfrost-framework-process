@@ -2,6 +2,15 @@
 
 Changelog of rimfrost-framework-process.
 
+## 2.3.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([5c0ad](https://github.com/Forsakringskassan/rimfrost-framework-process/commit/5c0ad48d5ee2bd7) Ulf Slunga)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([64a9f](https://github.com/Forsakringskassan/rimfrost-framework-process/commit/64a9fd8b17ee568) renovate[bot])  
 ## 2.2.1 (2026-12-04)
 
 ### Bug Fixes
